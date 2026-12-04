@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 12 | 10 |
+| 13 | 10 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (7)
+- [Uncategorized](#uncategorized) (8)
 - [brute force](#brute-force) (1)
 - [dfs and similar](#dfs-and-similar) (3)
 - [dsu](#dsu) (2)
@@ -36,6 +36,7 @@
 | 2253A | [The Best Card](https://codeforces.com/contest/2253/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/2253/A%20-%20The%20Best%20Card/solution.cpp) |
 | 2286A | [Minutes Before the New Year](https://codeforces.com/contest/2286/problem/A) | Unrated | [Kotlin 1.9](https://github.com/VedantMS/codeforces/blob/HEAD/2286/A%20-%20Minutes%20Before%20the%20New%20Year/solution.txt) |
 | 2286B | [Diverse Strings](https://codeforces.com/contest/2286/problem/B) | Unrated | [Kotlin 1.9](https://github.com/VedantMS/codeforces/blob/HEAD/2286/B%20-%20Diverse%20Strings/solution.txt) |
+| 2286C | [Array Stabilization](https://codeforces.com/contest/2286/problem/C) | Unrated | [Kotlin 1.9](https://github.com/VedantMS/codeforces/blob/HEAD/2286/C%20-%20Array%20Stabilization/solution.txt) |
 
 ### brute force
 
