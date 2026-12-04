@@ -1,0 +1,15 @@
+fun main() {
+    var t = readln().toInt();
+ 
+    while (t-- > 0) {
+        val (n, m, k) = readln().split(" ").map { it.toInt() };
+ 
+        val cards = n / k;
+        val first = minOf(m, cards);
+        val remaining = m - first;
+ 
+        val second = (remaining + k - 2) / (k - 1);
+ 
+        println(first - second);
+    }
+}
