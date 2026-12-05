@@ -1,0 +1,29 @@
+fun main() {
+    var s = readln();
+ 
+    val leftBracket = s.indexOf('[');
+    val rightBracket = s.lastIndexOf(']');
+ 
+    if (leftBracket == -1 || rightBracket == -1 || leftBracket >= rightBracket) {
+        println(-1);
+        return;
+    }
+ 
+    val leftColon = s.indexOf(':', leftBracket + 1);
+    val rightColon = s.lastIndexOf(':', rightBracket - 1);
+ 
+    if (leftColon == -1 || rightColon == -1 || leftColon >= rightColon) {
+        println(-1);
+        return;
+    }
+ 
+    var num = 0;
+ 
+    for (i in leftColon + 1 until rightColon) {
+        if (s[i] == '|') {
+            num++
+        }
+    }
+ 
+    println(num + 4);
+}
