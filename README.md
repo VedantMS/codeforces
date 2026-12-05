@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 14 | 10 |
+| 15 | 10 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (9)
+- [Uncategorized](#uncategorized) (10)
 - [brute force](#brute-force) (1)
 - [dfs and similar](#dfs-and-similar) (3)
 - [dsu](#dsu) (2)
@@ -38,6 +38,7 @@
 | 2286B | [Diverse Strings](https://codeforces.com/contest/2286/problem/B) | Unrated | [Kotlin 1.9](https://github.com/VedantMS/codeforces/blob/HEAD/2286/B%20-%20Diverse%20Strings/solution.txt) |
 | 2286C | [Array Stabilization](https://codeforces.com/contest/2286/problem/C) | Unrated | [Kotlin 1.9](https://github.com/VedantMS/codeforces/blob/HEAD/2286/C%20-%20Array%20Stabilization/solution.txt) |
 | 2286D | [Berland Poker](https://codeforces.com/contest/2286/problem/D) | Unrated | [Kotlin 1.9](https://github.com/VedantMS/codeforces/blob/HEAD/2286/D%20-%20Berland%20Poker/solution.txt) |
+| 2286E | [Accordion](https://codeforces.com/contest/2286/problem/E) | Unrated | [Kotlin 1.9](https://github.com/VedantMS/codeforces/blob/HEAD/2286/E%20-%20Accordion/solution.txt) |
 
 ### brute force
 
