@@ -6,20 +6,23 @@
 
 | Total Problems | Topics |
 |---|---|
-| 15 | 10 |
+| 17 | 13 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (10)
-- [brute force](#brute-force) (1)
+- [Uncategorized](#uncategorized) (11)
+- [brute force](#brute-force) (2)
+- [data structures](#data-structures) (1)
 - [dfs and similar](#dfs-and-similar) (3)
+- [dp](#dp) (1)
 - [dsu](#dsu) (2)
 - [games](#games) (1)
 - [graphs](#graphs) (3)
 - [greedy](#greedy) (1)
 - [implementation](#implementation) (1)
+- [math](#math) (1)
 - [number theory](#number-theory) (1)
 - [schedules](#schedules) (1)
 
@@ -39,12 +42,20 @@
 | 2286C | [Array Stabilization](https://codeforces.com/contest/2286/problem/C) | Unrated | [Kotlin 1.9](https://github.com/VedantMS/codeforces/blob/HEAD/2286/C%20-%20Array%20Stabilization/solution.txt) |
 | 2286D | [Berland Poker](https://codeforces.com/contest/2286/problem/D) | Unrated | [Kotlin 1.9](https://github.com/VedantMS/codeforces/blob/HEAD/2286/D%20-%20Berland%20Poker/solution.txt) |
 | 2286E | [Accordion](https://codeforces.com/contest/2286/problem/E) | Unrated | [Kotlin 1.9](https://github.com/VedantMS/codeforces/blob/HEAD/2286/E%20-%20Accordion/solution.txt) |
+| 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/2294/B%20-%20Koshary%20II/solution.cpp) |
 
 ### brute force
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 217A | [Ice Skating](https://codeforces.com/contest/217/problem/A) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/217/A%20-%20Ice%20Skating/solution.cpp) |
+| 2294C | [Double Split Experiment](https://codeforces.com/contest/2294/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/2294/C%20-%20Double%20Split%20Experiment/solution.cpp) |
+
+### data structures
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2294C | [Double Split Experiment](https://codeforces.com/contest/2294/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/2294/C%20-%20Double%20Split%20Experiment/solution.cpp) |
 
 ### dfs and similar
 
@@ -53,6 +64,12 @@
 | 217A | [Ice Skating](https://codeforces.com/contest/217/problem/A) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/217/A%20-%20Ice%20Skating/solution.cpp) |
 | 500A | [New Year Transportation](https://codeforces.com/contest/500/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/500/A%20-%20New%20Year%20Transportation/solution.cpp) |
 | 977E | [Cyclic Components](https://codeforces.com/contest/977/problem/E) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/977/E%20-%20Cyclic%20Components/solution.cpp) |
+
+### dp
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2294C | [Double Split Experiment](https://codeforces.com/contest/2294/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/2294/C%20-%20Double%20Split%20Experiment/solution.cpp) |
 
 ### dsu
 
@@ -86,6 +103,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 500A | [New Year Transportation](https://codeforces.com/contest/500/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/500/A%20-%20New%20Year%20Transportation/solution.cpp) |
+
+### math
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2294C | [Double Split Experiment](https://codeforces.com/contest/2294/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/2294/C%20-%20Double%20Split%20Experiment/solution.cpp) |
 
 ### number theory
 
