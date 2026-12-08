@@ -1,0 +1,33 @@
+fun main() {
+    var q = readln().toInt();
+ 
+    val subscriptions = HashMap<String, Long>();
+ 
+    while (q-- > 0) {
+        val parts = readln().split(" ");
+ 
+        val t = parts[0].toLong();
+        val operation = parts[1];
+        val name = parts[2];
+ 
+        if (operation == "BUY") {
+            val d = parts[3].toLong();
+ 
+            val expiry = subscriptions[name] ?: t;
+ 
+            subscriptions[name] = maxOf(expiry, t) + d;
+        }
+        
+        else {
+            val expiry = subscriptions[name] ?: 0L;
+ 
+            if (t < expiry) {
+                println("YES");
+            }
+            
+            else {
+                println("NO");
+            }
+        }
+    }
+}
