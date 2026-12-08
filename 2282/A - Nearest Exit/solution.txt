@@ -1,0 +1,18 @@
+fun main() {
+    var t = readln().toInt();
+ 
+    while (t-- > 0) {
+        var (n, a, b) = readln().split(" ").map { it.toInt() }
+ 
+        val l = minOf(a, b)
+        val r = maxOf(a, b)
+ 
+        val ans = maxOf(
+            l - 1,
+            n - r,
+            (r - l) / 2
+        )
+ 
+        println(ans);
+    }
+}
