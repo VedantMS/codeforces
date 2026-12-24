@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 38 | 16 |
+| 39 | 16 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [Uncategorized](#uncategorized) (17)
-- [brute force](#brute-force) (6)
+- [brute force](#brute-force) (7)
 - [constructive algorithms](#constructive-algorithms) (1)
 - [data structures](#data-structures) (1)
 - [dfs and similar](#dfs-and-similar) (3)
@@ -22,7 +22,7 @@
 - [games](#games) (1)
 - [graphs](#graphs) (3)
 - [greedy](#greedy) (10)
-- [implementation](#implementation) (3)
+- [implementation](#implementation) (4)
 - [math](#math) (7)
 - [number theory](#number-theory) (3)
 - [schedules](#schedules) (1)
@@ -63,6 +63,7 @@
 | 1881A | [Don't Try to Count](https://codeforces.com/contest/1881/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/1881/A%20-%20Don't%20Try%20to%20Count/solution.cpp) |
 | 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.cpp) |
 | 2294C | [Double Split Experiment](https://codeforces.com/contest/2294/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/2294/C%20-%20Double%20Split%20Experiment/solution.cpp) |
+| 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.cpp) |
 
 ### constructive algorithms
 
@@ -133,6 +134,7 @@
 | 500A | [New Year Transportation](https://codeforces.com/contest/500/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/500/A%20-%20New%20Year%20Transportation/solution.cpp) |
 | 1766A | [Extremely Round](https://codeforces.com/contest/1766/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/1766/A%20-%20Extremely%20Round/solution.cpp) |
 | 1814A | [Coins](https://codeforces.com/contest/1814/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/1814/A%20-%20Coins/solution.cpp) |
+| 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/VedantMS/codeforces/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.cpp) |
 
 ### math
 
